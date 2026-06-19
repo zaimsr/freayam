@@ -1,0 +1,6 @@
+{
+  "name": "IoT Relay & DHT Controller",
+  "description": "Antarmuka web realtime untuk mengontrol 4 relay dan memantau sensor suhu & kelembaban DHT11/22 melalui Firebase Realtime Database, dilengkapi dengan perintah suara, login, dan mode gelap.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
